@@ -1,13 +1,14 @@
 {
   "expo": {
-    "name": "daftary-expo",
-    "slug": "daftary-expo",
+    "name": "دفتري",
+    "slug": "daftary",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "app.daftary.local"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +20,22 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single",
+      "name": "دفتري",
+      "shortName": "دفتري",
+      "lang": "ar",
+      "themeColor": "#f4f1ea",
+      "backgroundColor": "#f4f1ea"
+    },
+    "experiments": {
+      "baseUrl": "/daftary"
+    },
+    "plugins": [
+      "expo-sharing",
+      "expo-font",
+      "@react-native-community/datetimepicker"
+    ]
   }
 }

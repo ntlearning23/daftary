@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/ntayeh/Desktop/budget managment",
+  "configFile": null,
+  "mode": "development",
+  "pid": 31336,
+  "startTime": "win32:639335371961219089",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
