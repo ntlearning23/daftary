@@ -1,4 +1,4 @@
-const CACHE = 'daftary-pwa-v1';
+const CACHE = 'daftary-pwa-v2';
 const PRECACHE = [
   "/daftary/",
   "/daftary/index.html",
@@ -16,7 +16,7 @@ const PRECACHE = [
   "/daftary/icon-512.png",
   "/daftary/index.html",
   "/daftary/manifest.webmanifest",
-  "/daftary/_expo/static/js/web/index-ad67781841e89ce9847695f332d1bbde.js"
+  "/daftary/_expo/static/js/web/index-04b4da9252c59480abb6f0f511501f86.js"
 ];
 
 self.addEventListener('install', (event) => {
